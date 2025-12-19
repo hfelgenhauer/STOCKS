@@ -6,6 +6,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.stats import norm
 
+
+
 def get_data(Stock_ticker, start="2020-01-01", end="2025-6-23"):
     #input date + 1
     data = yf.download(Stock_ticker, start, end)
